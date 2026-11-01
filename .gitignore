@@ -232,4 +232,8 @@ marimo/_lsp/
 __marimo__/
 
 # Streamlit
+<<<<<<< HEAD
 .streamlit/secrets.toml
+=======
+.streamlit/secrets.toml
+>>>>>>> a11d6bc6b479c7af2f25244049b06a3def2098a2
