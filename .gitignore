@@ -1,0 +1,14 @@
+# NEVER commit MIMIC data or derived images (PhysioNet DUA)
+*.npy
+*.npz
+*.csv
+*.jpg
+*.jpeg
+*.dcm
+*.h5
+*.pt
+*.pth
+data/
+checkpoints/
+.DS_Store
+.vscode/
